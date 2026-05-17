@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>任务完成系统</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+    <div class="header">
+        <div id="search-container">
+            <input type="text" id="search-input" placeholder="搜索姓名...">
+            <button id="search-btn">搜索</button>
+        </div>
+        <div class="task-stats">
+            <span id="uncompleted-count">未完成: 0</span>
+        </div>
+        <h1>任务完成系统</h1>
+        <div class="task-stats">
+            <span id="completed-count">已完成: 0</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="left-panel">
+            <div class="button-group">
+                <button id="import-btn">导入姓名</button>
+                <input type="file" id="file-input" accept=".xlsx, .xls" style="display: none;">
+                <button id="reset-btn">重置</button>
+                <button id="fullscreen-btn">全屏</button>
+            </div>
+            <div class="control-buttons">
+                <button id="undo-btn" title="撤销">↶</button>
+                <button id="redo-btn" title="恢复">↷</button>
+            </div>
+        </div>
+        <div class="right-panel" id="name-container">
+            <!-- 姓名将在这里动态生成 -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
